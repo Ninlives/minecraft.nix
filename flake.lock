@@ -28,11 +28,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797361247,
-        "narHash": "sha256-8qHI1VJJp+m8qqYekKoTemu71D388vUWDFIy4N3pS3o=",
+        "lastModified": 1797484047,
+        "narHash": "sha256-y7MnxArMgxTGuDWWuFH2Lt2z4bb0WgaZ8oCxt17mnaY=",
         "owner": "Ninlives",
         "repo": "minecraft.json",
-        "rev": "38cd978b169fa75db5a822c2dc45cdb554c7cef9",
+        "rev": "1e839b87b31b641376e6fdcbba25f062968a85a9",
         "type": "github"
       },
       "original": {
@@ -43,11 +43,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797419704,
-        "narHash": "sha256-TUL3Wr/PABOnhDjf6FYMhiykqPBVO3FLDBmUlLP5sYo=",
+        "lastModified": 1797483617,
+        "narHash": "sha256-lnsnHuWZwFbUKaarn8DRry5HEJ2AqumS9981o0aQoZQ=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "9109e0d3a9c1df1868ba755bd1305aefcc6cc383",
+        "rev": "4132f72a86895fcc6ed7ab31f016d55f7459a026",
         "type": "github"
       },
       "original": {
